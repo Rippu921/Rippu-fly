@@ -25,12 +25,12 @@
 
 | 版本 | 平台 | 下载 |
 | --- | --- | --- |
-| 网页单文件 | Windows / macOS / Linux，用浏览器打开 | [（电脑版）椎普：穿云越谷v1.2.html](https://github.com/Rippu921/Rippu-fly/releases/download/v1.2.1/%EF%BC%88%E7%94%B5%E8%84%91%E7%89%88%EF%BC%89%E6%A4%8E%E6%99%AE%EF%BC%9A%E7%A9%BF%E4%BA%91%E8%B6%8A%E8%B0%B7v1.2.html) |
-| 安卓 | Android 7.0+ | [（安卓版）椎普：穿云越谷v1.2.apk](https://github.com/Rippu921/Rippu-fly/releases/download/v1.2.1/%EF%BC%88%E5%AE%89%E5%8D%93%E7%89%88%EF%BC%89%E6%A4%8E%E6%99%AE%EF%BC%9A%E7%A9%BF%E4%BA%91%E8%B6%8A%E8%B0%B7v1.2.apk) |
-| Windows 单文件 exe | Windows 10/11 | [（电脑版）椎普：穿云越谷v1.2.exe](https://github.com/Rippu921/Rippu-fly/releases/download/v1.2.1/%EF%BC%88%E7%94%B5%E8%84%91%E7%89%88%EF%BC%89%E6%A4%8E%E6%99%AE%EF%BC%9A%E7%A9%BF%E4%BA%91%E8%B6%8A%E8%B0%B7v1.2.exe) |
-| macOS 工程包 | macOS 11+ | [（Mac版）椎普：穿云越谷v1.2-工程.zip](https://github.com/Rippu921/Rippu-fly/releases/download/v1.2.1/%EF%BC%88Mac%E7%89%88%EF%BC%89%E6%A4%8E%E6%99%AE%EF%BC%9A%E7%A9%BF%E4%BA%91%E8%B6%8A%E8%B0%B7v1.2-%E5%B7%A5%E7%A8%8B.zip) |
+| 网页单文件 | Windows / macOS / Linux，用浏览器打开 | [v1.2.html](https://github.com/Rippu921/Rippu-fly/releases/download/v1.2.1/v1.2.html) |
+| 安卓 | Android 7.0+ | [v1.2.apk](https://github.com/Rippu921/Rippu-fly/releases/download/v1.2.1/v1.2.apk) |
+| Windows 单文件 exe | Windows 10/11 | [v1.2.exe](https://github.com/Rippu921/Rippu-fly/releases/download/v1.2.1/v1.2.exe) |
+| macOS 工程包 | macOS 11+ | [Mac.v1.2-.zip](https://github.com/Rippu921/Rippu-fly/releases/download/v1.2.1/Mac.v1.2-.zip) |
 
-网页版双击用浏览器打开就能玩，不用安装、不用联网。exe 需要系统里的 Edge WebView2 运行时；安卓第一次安装要允许“安装未知应用”。
+网页版双击用浏览器打开就能玩，不用安装、不用联网。exe 需要系统里的 Edge WebView2 运行时；安卓第一次安装要允许“安装未知应用”。GitHub 会去掉上传文件名里的中文字符，所以下载到的文件名就是上表里的 `v1.2.html` 这类名字。
 
 ## 截图
 
