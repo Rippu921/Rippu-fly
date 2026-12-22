@@ -16,6 +16,7 @@
     <img src="https://img.shields.io/badge/Safari-000000?style=flat-square&logo=safari&logoColor=white" alt="Safari">
     <img src="https://img.shields.io/badge/three.js-000000?style=flat-square&logo=three.js&logoColor=white" alt="three.js">
     <img src="https://img.shields.io/badge/WebGL2-990000?style=flat-square" alt="WebGL2">
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-LGPL%20v2.1-blue.svg" alt="License: LGPL-2.1"></a>
   </p>
 </div>
 
@@ -97,3 +98,7 @@ node test.mjs q=1 a     # 截图；test2…test20 是回归测试
 - 安卓：`powershell -NoProfile -ExecutionPolicy Bypass -File packaging\android\refresh.ps1`
 - Windows exe：`powershell -NoProfile -ExecutionPolicy Bypass -File packaging\win-exe\build.ps1`
 - macOS：在 Mac 上 `cd packaging/macos && ./build.sh`
+
+## 许可证
+
+本项目基于 [GNU Lesser General Public License v2.1](LICENSE)（LGPL-2.1）授权。
