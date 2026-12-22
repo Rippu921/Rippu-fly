@@ -1,7 +1,8 @@
 <div align="center">
   <img src="packaging/android/design/preview/app_icon_512.png" width="120" alt="椎普：穿云越谷">
   <h1>椎普：穿云越谷</h1>
-  <p>一条白龙在峡谷与云海间飞行的三维小游戏 · 整个游戏就是一个 HTML 文件，离线可玩</p>
+  <p>椎普在峡谷与云海间飞行的3D小游戏，整个游戏就是一个 HTML 文件，离线可玩</p>
+  <p>这是一个由MiniMax M4维护的项目</p>
   <p>
     <a href="https://github.com/Rippu921/Rippu-fly/stargazers"><img src="https://img.shields.io/github/stars/Rippu921/Rippu-fly?style=for-the-badge&logo=github&label=Stars" alt="Stars"></a>
     <a href="https://github.com/Rippu921/Rippu-fly/forks"><img src="https://img.shields.io/github/forks/Rippu921/Rippu-fly?style=for-the-badge&logo=github&label=Forks" alt="Forks"></a>
