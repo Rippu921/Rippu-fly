@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">椎普：穿云越谷</string>
+    <string name="exit_hint">再按一次返回退出</string>
+    <string name="paused_exit_hint">已暂停 · 再按一次返回退出</string>
+    <string name="load_failed">页面加载失败，请重新打开应用</string>
+</resources>

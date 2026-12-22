@@ -1,0 +1,23 @@
+{
+  "name": "zhuipu-dragon-flight",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "esbuild": "^0.28.2",
+    "mpg123-decoder": "^1.0.3",
+    "playwright-core": "^1.66.1"
+  },
+  "type": "module",
+  "private": true
+}
